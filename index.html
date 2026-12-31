@@ -166,20 +166,12 @@
   ul.clean, ol.clean { margin: 6px 0; padding-left: 19px; font-size: 13.8px; }
   ul.clean li, ol.clean li { margin-bottom: 5px; }
 
-  /* Videos */
-  .video-list { display: grid; gap: 9px; }
-  .v-link {
-    display: flex; align-items: center; gap: 11px; text-decoration: none;
-    background: #FFFDF9; border: 1px solid var(--accent-border);
-    border-radius: 12px; padding: 10px 12px; color: var(--text);
-  }
-  .v-play {
-    flex: 0 0 32px; height: 32px; border-radius: 9px;
-    background: var(--accent); color: #fff;
-    display: flex; align-items: center; justify-content: center; font-size: 13px;
-  }
-  .v-meta strong { display: block; font-size: 13.5px; color: var(--accent-dark); line-height: 1.3; }
-  .v-meta span { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }
+  /* Compact mobile table */
+  .mini-tbl-wrap { overflow-x: auto; padding: 10px 14px 14px; border-top: 1px solid var(--border); background: #FFFDF9; }
+  .mini-tbl { width: 100%; border-collapse: collapse; font-size: 12.5px; line-height: 1.5; }
+  .mini-tbl th, .mini-tbl td { border-bottom: 1px solid var(--border); padding: 7px 6px; text-align: left; vertical-align: top; }
+  .mini-tbl th { color: var(--muted); font-weight: 700; background: var(--surface-warm); font-size: 12px; }
+  .mini-tbl tr:last-child td { border-bottom: none; }
 
   /* Diagrams */
   .diag-card { padding: 0; overflow: hidden; }
@@ -385,44 +377,6 @@
         <li><strong>握方向盘持杖</strong>：余光随时同时看到两只手套在腰前，大弯换刃只需手腕向前轻轻虚送。</li>
       </ul>
     </div>
-
-    <div class="card">
-      <h2 class="card-title">精选教学视频（联网可看）</h2>
-      <div class="video-list">
-        <a class="v-link" href="https://www.youtube.com/watch?v=J4qoJlwSpQ4" target="_blank" rel="noopener">
-          <div class="v-play">▶</div>
-          <div class="v-meta"><strong>Stomp It: Fix Carving Mistakes in 1-Day</strong><span>治整体倒体、弯底搓雪与 A 板的 6 步通关</span></div>
-        </a>
-        <a class="v-link" href="https://www.youtube.com/watch?v=iW5fbPR5Zas" target="_blank" rel="noopener">
-          <div class="v-play">▶</div>
-          <div class="v-meta"><strong>3 Best Carving Drills (标枪 + 反弓)</strong><span>专治内倒、后坐与后半弯甩尾</span></div>
-        </a>
-        <a class="v-link" href="https://www.youtube.com/watch?v=lT4DYWruf_M" target="_blank" rel="noopener">
-          <div class="v-play">▶</div>
-          <div class="v-meta"><strong>Stomp It: Stop Skiing Backseat</strong><span>居中前压甜点 + 99% 外板承重</span></div>
-        </a>
-        <a class="v-link" href="https://www.youtube.com/watch?v=sKShKQsWbpw" target="_blank" rel="noopener">
-          <div class="v-play">▶</div>
-          <div class="v-meta"><strong>Carv: 3 Drills to Carve Like a Racer</strong><span>脚踝滚刃、外板加压与髋部反弓</span></div>
-        </a>
-        <a class="v-link" href="https://www.youtube.com/watch?v=-18PCoxF1Oc" target="_blank" rel="noopener">
-          <div class="v-play">▶</div>
-          <div class="v-meta"><strong>SIA Austria: Javelin Turns</strong><span>奥地利体系标枪转弯与上下分离</span></div>
-        </a>
-        <a class="v-link" href="https://www.youtube.com/watch?v=Ut-jaUT7dpE" target="_blank" rel="noopener">
-          <div class="v-play">▶</div>
-          <div class="v-meta"><strong>How to Pole Plant | 3 Steps for Flow</strong><span>点杖时机与 12/6 点换刃衔接</span></div>
-        </a>
-        <a class="v-link" href="https://www.youtube.com/watch?v=raSPTO3iiFY" target="_blank" rel="noopener">
-          <div class="v-play">▶</div>
-          <div class="v-meta"><strong>Graham Bell: The Right Stance Width</strong><span>站距过窄为何会锁死立刃与转腿空间</span></div>
-        </a>
-        <a class="v-link" href="https://www.youtube.com/watch?v=nQ1Y4vdWk-Q" target="_blank" rel="noopener">
-          <div class="v-play">▶</div>
-          <div class="v-meta"><strong>Fabo: The Right Stance for Skiing</strong><span>为什么黄金站距等于正常走路的髋宽</span></div>
-        </a>
-      </div>
-    </div>
   </section>
 
   <!-- ==================== TAB 3: 图解复盘 ==================== -->
@@ -482,8 +436,43 @@
       </div>
     </div>
 
+    <div class="card diag-card">
+      <div class="diag-head">
+        <h3>图 6 · 换刃引申量化对比：12.31 #27→#28 vs 标准微引申</h3>
+        <p>膝髋只轻轻舒展 10–15%（头顶只升高 5–8 cm），脚踝全程锁死贴鞋舌、不打开！</p>
+      </div>
+      <div class="diag-img-wrap" data-zoom="./assets/extension_diagram.jpg">
+        <img src="./assets/extension_diagram.jpg" alt="换刃引申量化对比图解" loading="lazy" />
+        <span class="zoom-hint">点击放大</span>
+      </div>
+    </div>
+
+    <div class="card diag-card">
+      <div class="diag-head">
+        <h3>图 7 · 脚踝呼吸图 &amp; 外/内脚全程对照表（绝不硬绷！）</h3>
+        <p>靠重力自然靠在鞋舌上：外脚「压力最重且有呼吸」，内脚「折得最深但几乎没重量」。</p>
+      </div>
+      <div class="diag-img-wrap" data-zoom="./assets/ankle_breathing.jpg">
+        <img src="./assets/ankle_breathing.jpg" alt="12→3→6点脚踝呼吸曲线图" loading="lazy" />
+        <span class="zoom-hint">点击放大</span>
+      </div>
+      <div class="mini-tbl-wrap">
+        <table class="mini-tbl">
+          <thead>
+            <tr><th style="width:22%;">阶段</th><th style="width:39%;">外脚（承重主角）</th><th style="width:39%;">内脚（收短让位）</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>12点</strong><br/>换刃</td><td>轻触鞋舌（压力 ~25%，保持 ~18° 前倾不打直）</td><td>卸掉上一弯重压，放松轻触（~25%）</td></tr>
+            <tr><td><strong>1–2点</strong><br/>入弯</td><td>小腿压进鞋舌前内侧，大脚趾球渐进加压（30→60%）</td><td>继续变轻（~15%），脚踝往深里折、小脚趾外侧轻翻刃</td></tr>
+            <tr><td><strong>3–5点</strong><br/>弯底</td><td><strong>压力峰值（85–100%）</strong>，脚踝稳在 ~24° 扛住离心力</td><td><strong>几乎无重（~10%）</strong>，但折叠最深（~30%）收短内腿让反弓</td></tr>
+            <tr><td><strong>6点</strong><br/>出弯</td><td>膝髋轻展 10–15%，压力回落轻触（~25%），交棒</td><td>原本折在前面，顺势接管变成下一弯新外脚</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
     <div class="card">
-      <h3 class="drill-h">图 6 · 教练复盘：假大弯 vs 真大弯（1-2-3-4 四拍）</h3>
+      <h3 class="drill-h">图 8 · 教练复盘：假大弯 vs 真大弯（1-2-3-4 四拍）</h3>
       <svg viewBox="0 0 860 285" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;border-radius:10px;">
         <rect width="860" height="285" rx="12" fill="#FAF9F5"/>
         <rect x="14" y="14" width="408" height="257" rx="12" fill="#FFFFFF" stroke="#F1BCB7" stroke-width="2"/>

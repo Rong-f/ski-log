@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ski-log-v20261231-2';
+const CACHE_NAME = 'ski-log-v20261231-3';
 const ASSETS = [
   './',
   './index.html',
@@ -10,7 +10,9 @@ const ASSETS = [
   './assets/p3_diagram.jpg',
   './assets/ski_lead.jpg',
   './assets/pole_hand.jpg',
-  './assets/stance_width.jpg'
+  './assets/stance_width.jpg',
+  './assets/extension_diagram.jpg',
+  './assets/ankle_breathing.jpg'
 ];
 
 self.addEventListener('install', (e) => {
